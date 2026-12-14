@@ -14,17 +14,22 @@
   }
 
   .ducky-beta-banner {
+    flex-wrap: wrap;
+    gap: clamp(0.5rem, 2vw, 1.5rem);
+    box-sizing: border-box;    
+    max-width: 100%;
+    height: auto;
+    overflow-wrap: anywhere;
     position: relative;
     display: flex;
     align-items: center;
     justify-content: space-between;
     margin: 0 auto;
-    padding: 1.3rem clamp(1.3rem, 4vw, 3.5rem);
-    width: 100%;
-    min-height: 158px;
+    padding: clamp(0.75rem, 3vw, 1.3rem) clamp(0.75rem, 4vw, 3.5rem);
+    width: min(95%, max(75%, 600px));
+    min-height: clamp(100px, 12vw, 158px);
     border: 1px solid #c9d9e7;
     border-radius: 20px;
-    overflow: hidden;
     color: #102740;
     text-decoration: none;
     background: radial-gradient(circle at 83% 50%, rgba(33, 150, 243, .13), transparent 43%), linear-gradient(110deg, #ffffff, #f3f8fc 72%, #ffffff);
