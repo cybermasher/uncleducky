@@ -18,9 +18,9 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin: 8.5rem auto -4rem;
+    margin: 0 auto;
     padding: 1.3rem clamp(1.3rem, 4vw, 3.5rem);
-    width: min(1120px, calc(100% - 2rem));
+    width: 100%;
     min-height: 158px;
     border: 1px solid #c9d9e7;
     border-radius: 20px;
